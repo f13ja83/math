@@ -9,5 +9,17 @@
   "start_url": "/math/",
   "theme_color": "#e9edef",
   "id": "/math/",
-  "description": "تطبيق يساعد معلم الرياضيات في إدارة الصفوف"
+  "description": "تطبيق يساعد معلم الرياضيات في إدارة الصفوف",
+  "icons": [
+    {
+      "src": "./1796954028527.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./1796954205868.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
