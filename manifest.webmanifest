@@ -1,0 +1,13 @@
+{
+  "background_color": "#faf3f3",
+  "dir": "rtl",
+  "display": "standalone",
+  "name": "مساعد معلم الرياضيات",
+  "orientation": "any",
+  "scope": "/math/",
+  "short_name": "مساعد الرياضيات",
+  "start_url": "/math/",
+  "theme_color": "#e9edef",
+  "id": "/math/",
+  "description": "تطبيق يساعد معلم الرياضيات في إدارة الصفوف"
+}
